@@ -38,7 +38,7 @@ and SHAP-based interpretability results.
 ## Setup
 
 ```bash
-git clone https://github.com/arifuzzaman-chy/mtl-thalassemia-anemia-cbc.git
+git clone https://github.com/arifuzzamanchy/mtl-thalassemia-anemia-cbc.git
 cd mtl-thalassemia-anemia-cbc
 pip install -r requirements.txt
 ```
