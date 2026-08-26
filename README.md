@@ -16,9 +16,10 @@ routine Complete Blood Count (CBC) parameters — RBC, MCV, MCH, MCHC, WBC, PLT
 | Thalassemia carrier detection | AUROC | 0.9410 | [0.9137, 0.9649] |
 | WHO anemia severity (4-class) | Macro F1 | 0.9280 | [0.8956, 0.9557] |
 | SKILICARSLAN-naive variant (n=15,300, previously unseen) | Accuracy / Weighted F1 | 90.9% / 0.91 | — |
+
 **Note on the third row:** the main MTL ensemble's Task 2 training pool includes 80% of the SKILICARSLAN dataset, so its internal test performance is not a clean generalization estimate for that source. A separate ensemble variant — trained with SKILICARSLAN fully excluded — was evaluated once on the complete, unseen SKILICARSLAN cohort to obtain this honest estimate. See Section IV of the paper for details.
-See the paper for full baseline comparisons, ablations, calibration analysis,
-and SHAP-based interpretability results.
+
+See the paper for full baseline comparisons, ablations, calibration analysis, and SHAP-based interpretability results.
 
 ## Repository structure
 
