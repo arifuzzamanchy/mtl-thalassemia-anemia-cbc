@@ -15,8 +15,8 @@ routine Complete Blood Count (CBC) parameters — RBC, MCV, MCH, MCHC, WBC, PLT
 |---|---|---|---|
 | Thalassemia carrier detection | AUROC | 0.9410 | [0.9137, 0.9649] |
 | WHO anemia severity (4-class) | Macro F1 | 0.9280 | [0.8956, 0.9557] |
-| External validation (n=15,300, held out) | Accuracy / Weighted F1 | 90.9% / 0.91 | — |
-
+| SKILICARSLAN-naive variant (n=15,300, previously unseen) | Accuracy / Weighted F1 | 90.9% / 0.91 | — |
+**Note on the third row:** the main MTL ensemble's Task 2 training pool includes 80% of the SKILICARSLAN dataset, so its internal test performance is not a clean generalization estimate for that source. A separate ensemble variant — trained with SKILICARSLAN fully excluded — was evaluated once on the complete, unseen SKILICARSLAN cohort to obtain this honest estimate. See Section IV of the paper for details.
 See the paper for full baseline comparisons, ablations, calibration analysis,
 and SHAP-based interpretability results.
 
@@ -72,9 +72,7 @@ python src/train_mtl.py --task1-csv processed/task1.csv \
 `data_prep.py` prints the number of records dropped at each cleaning step
 (missing CBC values, excluded diagnoses) for full transparency.
 
-The complete original analysis — including baseline models, SHAP
-explainability, calibration, and the external validation check — is in
-`notebooks/full_pipeline.ipynb`.
+The complete original analysis — including baseline models, SHAP explainability, calibration, and the SKILICARSLAN generalization check — is in `notebooks/full_pipeline.ipynb`.
 
 ## Citation
 
