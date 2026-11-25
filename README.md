@@ -6,8 +6,8 @@ Detection and Anemia Severity Prediction Using Routine CBC Parameters"*
 
 A hard-parameter-sharing Multi-Task Learning (MTL) model that jointly predicts
 (1) thalassemia carrier status and (2) WHO anemia severity grade from six
-routine Complete Blood Count (CBC) parameters — RBC, MCV, MCH, MCHC, WBC, PLT
-— available on essentially any basic hematology analyzer.
+routine Complete Blood Count (CBC) parameters - RBC, MCV, MCH, MCHC, WBC, PLT
+- available on essentially any basic hematology analyzer.
 
 ## Results summary
 
@@ -17,7 +17,7 @@ routine Complete Blood Count (CBC) parameters — RBC, MCV, MCH, MCHC, WBC, PLT
 | WHO anemia severity (4-class) | Macro F1 | 0.9280 | [0.8956, 0.9557] |
 | SKILICARSLAN-naive variant (n=15,300, previously unseen) | Accuracy / Weighted F1 | 90.9% / 0.91 | — |
 
-**Note on the third row:** the main MTL ensemble's Task 2 training pool includes 80% of the SKILICARSLAN dataset, so its internal test performance is not a clean generalization estimate for that source. A separate ensemble variant — trained with SKILICARSLAN fully excluded — was evaluated once on the complete, unseen SKILICARSLAN cohort to obtain this honest estimate. See Section IV of the paper for details.
+**Note on the third row:** the main MTL ensemble's Task 2 training pool includes 80% of the SKILICARSLAN dataset, so its internal test performance is not a clean generalization estimate for that source. A separate ensemble variant , trained with SKILICARSLAN fully excluded - was evaluated once on the complete, unseen SKILICARSLAN cohort to obtain this honest estimate. See Section IV of the paper for details.
 
 See the paper for full baseline comparisons, ablations, calibration analysis, and SHAP-based interpretability results.
 
@@ -94,5 +94,5 @@ MIT — see [LICENSE](LICENSE).
 
 ## Contact
 
-Md. Arifuzzaman Chy — arifuzzaman.chy@rmstu.edu.bd
+Md. Arifuzzaman Chy — arifefty100@gmail.com
 Dept. of Computer Science and Engineering, Rangamati Science and Technology University
